@@ -1,0 +1,25 @@
+/* Swapped theme: burgundy pages, cream text. Delete the <link href="dark.css"> lines to go back. */
+:root{--d:#370003;--c:#f7eedf;--m:#d3c3ad;color-scheme:dark}
+html body,html header{background:var(--d);color:var(--c)}
+html .bar{background:var(--c);color:var(--d)}html .bar em{color:#8a1c20}
+html .ic,html #menu,html .back,html .head a,html .hero nav.open{color:var(--c)}html .hero nav.open{background:var(--d)}
+html .arrows button{background:var(--d);color:var(--c);border-color:var(--c)}html .arrows button:hover{background:var(--c);color:var(--d)}
+html article b,html .look b{color:var(--c)}html article p,html .crumbs,html #count,html .ln span,html .acc details p,html .it span{color:var(--m)}
+html .qa{border-color:var(--c);color:var(--c)}html .qa:hover,html .qa.done{background:var(--c);color:var(--d)}
+html .story,html .story h2,html .wlp h1,html .co h1,html .info h1,html .price,html .err,html .msg,html #note,html .rel .all,html #chips button.on,html #chips button:hover{color:var(--c)}
+html .price,html #chips button.on,html #chips button:hover{border-bottom-color:var(--c)}html .rel .all{border-bottom-color:var(--c)}
+html #chips{border-color:#5a2a2d}html #chips button{color:var(--m)}
+html .club,html .sum,html #search,html #qv,html .pay label{color:#222}html .club{background:var(--c)}
+html .go,html .add{background:var(--c);color:var(--d)}
+html .q button,html .r button{color:var(--c);border-color:var(--c)}html .q button:hover{background:var(--c);color:var(--d)}
+html .co label{color:var(--m)}html .ln{border-color:#5a2a2d}html .ln select{color:#222}
+html .wl{border-color:var(--c);color:var(--c)}html .wl[aria-pressed=true]{background:#5a2a2d}
+html .sizes input:checked+label{background:var(--c);border-color:var(--c);color:var(--d)}
+html .thumbs button[aria-current=true]{border-color:var(--c)}html .acc details{border-color:#6b3a3d}
+html footer{background:#240002;color:#e8dcc8}html footer h4{color:var(--c)}html footer a:hover{color:#fff}
+html .social i{border-color:var(--c);color:var(--c)}html .social i:hover{background:var(--c);color:var(--d)}
+html footer::after{border-color:#4a2a2c;color:var(--m)}
+html .info{color:var(--c)}html .sizes label,html .qty,html .qty button{border-color:#8a6a6c;color:var(--c)}html .qty{border-color:#8a6a6c}
+html .acc summary,html .acc details p{color:var(--c)}html .acc details p{color:var(--m)}
+html footer a{color:#e8dcc8}html footer p{color:#e8dcc8}
+html .sum .it span{color:#777}html .sum p{color:#777}
